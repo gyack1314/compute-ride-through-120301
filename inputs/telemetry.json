@@ -98,7 +98,12 @@
           7.5,
           8.3
         ],
-        "at": 106
+        "at": 106,
+        "localCommitment": {
+          "job": "training",
+          "minKw": 40,
+          "through": 160
+        }
       }
     },
     {
@@ -184,6 +189,22 @@
           "cursor"
         ],
         "at": 144
+      }
+    },
+    {
+      "receivedAt": 158,
+      "device": "R3",
+      "type": "readable",
+      "payload": {
+        "job": "training",
+        "id": "ck110",
+        "step": 110,
+        "fragments": [
+          "weights",
+          "optim",
+          "cursor"
+        ],
+        "at": 156
       }
     }
   ]
