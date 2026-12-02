@@ -1,0 +1,86 @@
+{
+  "rows": {
+    "R1": {
+      "supply": "BAT-1",
+      "capacityGPUs": 16
+    },
+    "R2": {
+      "supply": "BAT-2",
+      "capacityGPUs": 18
+    },
+    "R3": {
+      "supply": "BAT-3",
+      "capacityGPUs": 16
+    }
+  },
+  "packs": {
+    "BAT-1": {
+      "maxKw": 82,
+      "reserveKWh": 6,
+      "freshWithinS": 15
+    },
+    "BAT-2": {
+      "maxKw": 76,
+      "reserveKWh": 4,
+      "freshWithinS": 18
+    },
+    "BAT-3": {
+      "maxKw": 45,
+      "reserveKWh": 4,
+      "freshWithinS": 18
+    }
+  },
+  "links": {
+    "R1:R2": {
+      "usableMBps": [
+        43,
+        52
+      ]
+    },
+    "R1:R3": {
+      "usableMBps": [
+        18,
+        22
+      ]
+    },
+    "R2:R3": {
+      "usableMBps": [
+        24,
+        32
+      ]
+    }
+  },
+  "jobs": {
+    "training": {
+      "home": "R1",
+      "deadline": 161,
+      "gpu": 10,
+      "kw": 40,
+      "maxLostSteps": 30,
+      "fragments": [
+        "weights",
+        "optim",
+        "cursor"
+      ],
+      "minReadableCopies": 1
+    },
+    "online": {
+      "home": "R2",
+      "minGpu": 12,
+      "kw": 38,
+      "minReplicaS": 85
+    },
+    "eval": {
+      "home": "R3",
+      "gpu": 8,
+      "kw": 25,
+      "deadline": 190,
+      "maxLostSteps": 8
+    }
+  },
+  "fragmentSizesMB": {
+    "weights": 273,
+    "optim": 940,
+    "cursor": 2
+  }
+}

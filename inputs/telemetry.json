@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "receivedAt": 73,
+      "device": "R2",
+      "type": "readable",
+      "payload": {
+        "job": "training",
+        "id": "ck90",
+        "at": 71,
+        "step": 90,
+        "fragments": [
+          "weights",
+          "optim",
+          "cursor"
+        ]
+      }
+    },
+    {
+      "receivedAt": 77,
+      "device": "R3",
+      "type": "readable",
+      "payload": {
+        "job": "training",
+        "id": "ck90",
+        "at": 76,
+        "step": 90,
+        "fragments": [
+          "weights",
+          "optim",
+          "cursor"
+        ]
+      }
+    },
+    {
+      "receivedAt": 87,
+      "device": "online",
+      "type": "live",
+      "payload": {
+        "row": "R2",
+        "gpus": 12,
+        "since": 86,
+        "through": 171
+      }
+    },
+    {
+      "receivedAt": 92,
+      "device": "BAT-1",
+      "type": "power",
+      "payload": {
+        "epoch": "b18",
+        "kw": [
+          73,
+          82
+        ],
+        "kWh": [
+          11,
+          13
+        ],
+        "at": 90
+      }
+    },
+    {
+      "receivedAt": 100,
+      "device": "training",
+      "type": "checkpoint",
+      "payload": {
+        "id": "ck110",
+        "step": 110,
+        "stage": "writing",
+        "row": "R1",
+        "at": 99
+      }
+    },
+    {
+      "receivedAt": 104,
+      "device": "R1",
+      "type": "fragment",
+      "payload": {
+        "checkpoint": "ck110",
+        "part": "weights",
+        "stamp": "ok1",
+        "persisted": true,
+        "at": 102
+      }
+    },
+    {
+      "receivedAt": 107,
+      "device": "BAT-1",
+      "type": "derate",
+      "payload": {
+        "epoch": "b18",
+        "kw": [
+          41,
+          46
+        ],
+        "kWh": [
+          7.5,
+          8.3
+        ],
+        "at": 106
+      }
+    },
+    {
+      "receivedAt": 109,
+      "device": "BAT-2",
+      "type": "load",
+      "payload": {
+        "currentKw": [
+          39,
+          44
+        ],
+        "at": 109
+      }
+    },
+    {
+      "receivedAt": 112,
+      "device": "R2",
+      "type": "fragment",
+      "payload": {
+        "checkpoint": "ck110",
+        "part": "optim",
+        "stamp": "ok2",
+        "persisted": false,
+        "at": 111
+      }
+    },
+    {
+      "receivedAt": 115,
+      "device": "training",
+      "type": "progress",
+      "payload": {
+        "step": 119,
+        "at": 114
+      }
+    },
+    {
+      "receivedAt": 118,
+      "device": "BAT-1",
+      "type": "link",
+      "payload": {
+        "state": "offline",
+        "at": 118
+      }
+    },
+    {
+      "receivedAt": 124,
+      "device": "R1",
+      "type": "fragment",
+      "payload": {
+        "checkpoint": "ck110",
+        "part": "optim",
+        "stamp": "ok2",
+        "persisted": true,
+        "at": 105
+      }
+    },
+    {
+      "receivedAt": 132,
+      "device": "R3",
+      "type": "readable",
+      "payload": {
+        "job": "training",
+        "id": "ck110",
+        "step": 110,
+        "fragments": [
+          "weights",
+          "cursor"
+        ],
+        "at": 130
+      }
+    },
+    {
+      "receivedAt": 145,
+      "device": "R2",
+      "type": "readable",
+      "payload": {
+        "job": "training",
+        "id": "ck110",
+        "step": 110,
+        "fragments": [
+          "weights",
+          "optim",
+          "cursor"
+        ],
+        "at": 144
+      }
+    }
+  ]
+}
